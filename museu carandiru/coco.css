@@ -1,0 +1,61 @@
+*{
+    margin: 0 auto;
+    padding: 1px;
+}
+
+body{
+   background-color: rgb(13, 13, 13);
+    font-family:'Courier New', Courier, monospace
+}
+
+p{
+    padding: 3px 100;
+    color:rgba(237, 245, 245, 0.582)
+}
+
+h1{
+    padding: 7px 0;
+    background: #c8d3f8;
+    color:rgba(237, 245, 245, 0.582)
+}
+
+h2{
+    padding: 30px;
+    height: 30 auto;
+    display: flex;
+    color:rgba(71, 211, 211, 0.582)
+
+
+}
+iframe{
+    padding: 25px;
+    display: flex;
+    align-content: flex-end;
+    width: fit-content;
+}
+.xixi
+{
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    font-size: small;
+    background-color: thistle;
+    color: blue;
+}
+.Yay
+{
+    display: flex;
+    flex-direction: row;
+    align-items: right;
+    font-size: x-large;
+    color: green
+}
+
+footer{
+    color: blueviolet;
+    background-color: antiquewhite;
+    padding: 30px;
+    display: flex;
+    justify-content: center;
+}
+
